@@ -10,3 +10,9 @@ Not using a supervisor even when supervising processes. codesmell for this is a 
 
 ### 0.6.0
 No need for internal supervision tree
+
+ports are processes,
+
+genservers need to trap exits.
+
+exit signal is not a message until it is transformed.
