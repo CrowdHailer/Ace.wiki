@@ -16,3 +16,5 @@ ports are processes,
 genservers need to trap exits.
 
 exit signal is not a message until it is transformed.
+
+Do as a chess talk. where does host information come from in sinatra?
