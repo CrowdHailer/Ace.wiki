@@ -17,4 +17,6 @@ genservers need to trap exits.
 
 exit signal is not a message until it is transformed.
 
+dialyzer doesn't work on .exs files and takes ALOT of memory
+
 Do as a chess talk. where does host information come from in sinatra?
