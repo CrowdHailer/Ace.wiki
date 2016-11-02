@@ -1,3 +1,10 @@
+# All the types of acceptor
+
+- Fixed number of servers all listening.
+- Server pings supervisor when it gets a connection.
+- Fixed number of acceptors, pass ownership on connection.
+- Ace pattern with governors.
+
 # The lessons from this project.
 
 TCP closing from client side.
